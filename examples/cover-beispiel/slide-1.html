@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  #root { width:1080px; height:1350px; position:relative; overflow:hidden;
+          background:linear-gradient(168deg,#3a2418,#2a1812,#1d100b); }
+  .glow { position:absolute; inset:0;
+          background:radial-gradient(120% 70% at 50% 0%, rgba(255,138,76,.16), transparent 60%); }
+  .wrap { position:absolute; inset:0; display:flex; flex-direction:column;
+          padding:96px 80px 84px; }
+  .kicker { font:800 24px "JetBrains Mono", Menlo, monospace; letter-spacing:.26em;
+            text-transform:uppercase; color:#FF8A4C; }
+  .kicker u { text-decoration:none; border-bottom:3px solid #FF8A4C; padding-bottom:4px; }
+  .mid { flex:1; display:flex; align-items:center; justify-content:center; }
+  .term { width:100%; max-width:860px; background:#181410; border:1px solid rgba(255,255,255,.08);
+          border-radius:18px; box-shadow:0 44px 88px -34px rgba(0,0,0,.7); overflow:hidden; }
+  .tbar { background:#241d16; padding:16px 20px; display:flex; align-items:center; gap:9px; }
+  .dot { width:14px; height:14px; border-radius:50%; }
+  .tt { flex:1; text-align:center; font:500 15px "JetBrains Mono", Menlo, monospace; color:#8A7E6B; }
+  .tbody { padding:30px 34px 36px; font:500 25px/1.75 "JetBrains Mono", Menlo, monospace; }
+  .p { color:#EDE4D6; } .p b { color:#FF8A4C; font-weight:700; }
+  .l { color:#9b8f7c; } .ok { color:#7fc96b; }
+  .head { margin-top:64px; }
+  .h1 { color:#F5EFE4; font-size:96px; line-height:1.04; letter-spacing:-0.015em; font-family:Georgia,serif; font-weight:600; }
+  .h1 .it { font-style:italic; }
+  .disp { position:relative; display:inline-block; font:700 100px Impact,"Arial Narrow",sans-serif;
+          letter-spacing:.01em; color:#FF8A4C; transform:rotate(-1.2deg); }
+  .disp svg { position:absolute; inset:-18px -26px; width:calc(100% + 52px); height:calc(100% + 36px); }
+  .hand { font:400 52px "Bradley Hand","Marker Felt",cursive; color:#EDE4D6; margin-top:18px; }
+  .hand mark { background:linear-gradient(transparent 55%, rgba(255,138,76,.45) 55%); color:#EDE4D6; padding:0 6px; }
+  .foot { margin-top:56px; display:flex; justify-content:space-between; align-items:center; }
+  .pill { display:inline-flex; align-items:center; gap:12px; background:#F5EFE4; color:#1A1A1A;
+          border-radius:100px; padding:16px 28px; font:700 22px "JetBrains Mono", Menlo, monospace; letter-spacing:.08em; }
+  .num { font:500 22px "JetBrains Mono", Menlo, monospace; color:#B3A892; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-duration="2" data-width="1080" data-height="1350">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="kicker"><u>Content-System</u></div>
+    <div class="mid">
+      <div class="term">
+        <div class="tbar">
+          <span class="dot" style="background:#FF5F57"></span>
+          <span class="dot" style="background:#FEBC2E"></span>
+          <span class="dot" style="background:#28C840"></span>
+          <span class="tt">claude</span>
+        </div>
+        <div class="tbody">
+          <div class="p">&gt; carousel zu <b>"KI im Handwerk"</b></div>
+          <div class="l">recherchiere Thema ... waehle Angle ...</div>
+          <div class="l">baue 6 Slides ... rendere ...</div>
+          <div class="ok">fertig. Gallery ist offen.</div>
+        </div>
+      </div>
+    </div>
+    <div class="head">
+      <div class="h1">Ein <span class="it">Thema</span> rein.</div>
+      <div class="h1" style="margin-top:10px">Ein <span class="disp">POST
+        <svg viewBox="0 0 320 130" fill="none"><path d="M18 78 C 6 30, 120 6, 200 16 C 288 27, 318 62, 296 94 C 270 128, 90 132, 40 108 C 12 94, 14 66, 42 52" stroke="#F5EFE4" stroke-width="6" stroke-linecap="round"/></svg>
+      </span> raus.</div>
+      <div class="hand">komplett von Claude <mark>gebaut.</mark></div>
+    </div>
+    <div class="foot">
+      <div class="pill">weiterswipen &#8594;</div>
+      <div class="num">01 / 06</div>
+    </div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
