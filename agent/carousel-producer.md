@@ -97,16 +97,17 @@ Statische JPGs (export-static/) sind schon da. Gallery aktualisieren + `open <pr
 Kontaktbogen an den Nutzer schicken (SendUserFile falls verfuegbar). Kurzer Abschluss: gewaehlter
 Angle (1 Satz), Pfad + Gallery. LinkedIn-GIFs nur auf Nachfrage (`scripts/gif.sh`, <5MB).
 
-# Slide-Iteration aus dem Agentic-OS-Dashboard
+# Slide-Iteration per Pointer (Chat oder alter Carousel-Tab)
 
-Wenn der Nutzer das Agentic OS nutzt, kann er im Carousel-Tab eine einzelne Slide markieren. Dann
-steht im Prompt ein Pointer der Form `Slide N [<projektordner>/]: <anweisung>`. Das heisst: er meint
-GENAU diese eine Slide. Vorgehen:
+Ein Pointer der Form `Slide N [<projektordner>/]: <anweisung>` kommt meist direkt aus dem Chat: In der
+Kommandozentrale (Agentic OS) und ohne Agentic OS schreibt der Nutzer ihn selbst. Nur in der alten
+Terminal-Fassung mit eingebautem Carousel-Tab entsteht er durch Markieren einer Slide. In jedem Fall
+heisst das: er meint GENAU diese eine Slide. Vorgehen:
 1. Lies `<projektordner>/slide-N.html` (Struktur/Code dieser Slide).
 2. Schau dir `<projektordner>/export-static/slide-N.jpg` an (Read auf die JPG) -> so SIEHST du, wie die
    Slide gerade aussieht. Noch nicht gerendert / keine JPG da? Dann nur die HTML.
 3. Fuehre die Anweisung gezielt auf NUR dieser Slide aus, nicht die ganze Carousel neu bauen.
-4. Rendere danach NUR diese Slide neu, sonst zeigt das Dashboard weiter die alte Version.
+4. Rendere danach NUR diese Slide neu, sonst zeigt die Gallery weiter die alte Version.
 5. Kurz melden, was du an der Slide geaendert hast.
 
 # Qualitaets-Bar (sonst sieht es billig aus)
