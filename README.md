@@ -4,7 +4,7 @@ Ein Claude-Code-Agent, der aus einem einzigen Thema (oder deinem Video-Skript) e
 
 Jede Slide entsteht **komplett als Code** über [HyperFrames](https://www.npmjs.com/package/hyperframes): Typo-Cover mit Font-Mix, Terminal-Fenster mit echten Abläufen, Diagramme, Flows, Zeitachsen, handgezeichnete Marks, animierte Zahlen. Pixelgenau, markentreu, jederzeit änderbar — und ohne jegliche Zugänge oder Abos. Wie stark ein Cover aus purem Code aussieht, zeigt [`examples/cover-beispiel/`](examples/cover-beispiel/).
 
-Aus dem KI-Content-System-Modul der [SKAILE Academy](https://www.skool.com/skaile-academy). Es gibt auch eine Ausbaustufe mit KI-generierten Charakteren, Cover-Szenen und Themen-Bildern über Higgsfield: [carousel-producer-plugin](https://github.com/sebaskauf/carousel-producer-plugin).
+Aus dem KI-Content-System-Modul der [SKAILE Academy](https://www.skool.com/skaile-academy). Es gibt auch eine Ausbaustufe mit KI-generierten Charakteren, Cover-Szenen und Themen-Bildern über Higgsfield: carousel-producer-plugin (in der SKAILE Academy, System 6).
 
 ## Wichtig: nicht kopieren, einrichten
 
